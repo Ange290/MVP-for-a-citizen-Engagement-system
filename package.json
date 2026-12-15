@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node initiate && node initiate && nodemon index.js"
+    "dev": "node initiate && node initiate && node initiate && nodemon index.js"
   },
   "repository": {
     "type": "git",
